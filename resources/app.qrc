@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/app_icon_32.png</file>
+        <file>icons/app_icon_64.png</file>
+        <file>icons/app_icon_128.png</file>
+        <file>icons/app_icon_256.png</file>
+        <file>demo/940edd29b9b6a00f.png</file>
+    </qresource>
+</RCC>

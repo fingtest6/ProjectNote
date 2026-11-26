@@ -1,0 +1,20 @@
+{
+  "name": "projectnote-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Private password-protected Vercel web edition & non-destructive incremental sync service for ProjectNote",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node src/local-server.js",
+    "start": "node src/local-server.js",
+    "test": "node --test tests/*.test.js",
+    "hash-password": "node scripts/hash-password.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0",
+    "pg": "^8.13.1"
+  }
+}

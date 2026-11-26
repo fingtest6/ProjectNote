@@ -1,0 +1,8 @@
+node_modules/
+.vercel/
+.local-vault/
+.env
+.env.*
+.vercel
+.env*
+!.env.example

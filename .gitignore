@@ -1,39 +1,101 @@
-# ---------- dependencies ----------
-node_modules/
-.pnpm-store/
+# This file is used to ignore files which are generated
+# ----------------------------------------------------------------------------
 
-# ---------- build output ----------
-dist/
-dist-ssr/
-release/
-*.tsbuildinfo
-
-# ---------- Capacitor / Android generated ----------
-android/.gradle/
-android/build/
-android/app/build/
-android/app/debug/
-android/app/release/
-android/local.properties
-android/app/src/main/assets/public/
-android/app/src/main/assets/capacitor.config.json
-android/app/src/main/assets/capacitor.plugins.json
-android/capacitor-cordova-android-plugins/
-
-# ---------- runtime data ----------
-.sync_vault_cache.json
-*.log
-
-# ---------- 临时脚本（本机工具使用） ----------
-.ci-watch.mjs
-.git-relay.mjs
-
-# ---------- 遗留启动器产物（旧 .bat 方案，不再维护） ----------
-/项目便签.exe
-/app
-
-# ---------- OS / editor ----------
+*~
+*.autosave
+*.a
+*.core
+*.moc
+*.o
+*.obj
+*.orig
+*.rej
+*.so
+*.so.*
+*_pch.h.cpp
+*_resource.rc
+*.qm
+.#*
+*.*#
+core
+!core/
+tags
 .DS_Store
+.directory
+*.debug
+Makefile*
+*.prl
+*.app
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
 Thumbs.db
-.idea/
-.vscode/
+*.res
+*.rc
+!resources/app.rc
+/.qmake.cache
+/.qmake.stash
+**/.qmlls.ini
+
+# qtcreator generated files
+*.pro.user*
+*.qbs.user*
+CMakeLists.txt.user*
+
+# xemacs temporary files
+*.flc
+
+# Vim temporary files
+.*.swp
+
+# Visual Studio generated files
+*.ib_pdb_index
+*.idb
+*.ilk
+*.pdb
+*.sln
+*.suo
+*.vcproj
+*vcproj.*.*.user
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj
+*vcxproj.*
+
+# MinGW generated files
+*.Debug
+*.Release
+
+# Python byte code
+*.pyc
+
+# Binaries
+# --------
+*.dll
+*.exe
+
+# Directories with generated files
+.moc/
+.obj/
+.pch/
+.rcc/
+.uic/
+/build*/
+/.qtcreator/
+/.idea/
+/StickyNotes/
+
+# Signing keys, secrets, Vercel & local test state
+*.keystore
+*.jks
+*.apk
+*.aab
+.env
+.env.*
+!.env.example
+.vercel/
+.local-vault/
+web/node_modules/
+packaging/windows/*.bin
+packaging/windows/*.res
